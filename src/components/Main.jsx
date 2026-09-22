@@ -94,7 +94,7 @@ function Main() {
           Authorization: `Bearer ${apiKey}`, // Key here
         },
         body: JSON.stringify({
-          model: "llama-3.3-70b-versatile", // model required
+          model: "openai/gpt-oss-120b", // model required //deprecated: llama-3.3-70b-versatile
           messages: [
             {
               role: "user",
